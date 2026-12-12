@@ -2,9 +2,20 @@
 
 # ❖ IntuneWinAppUtil — Microsoft Win32 Content Prep Tool ❖
 
-**Command-Line Packaging Utility for Converting Classic Windows Installers (`EXE`, `MSI`, Scripts) into Encrypted `.intunewin` Packages for Microsoft Intune.**
 
-*Streamline enterprise Win32 application deployment, automated metadata extraction, and CI/CD packaging pipelines for Microsoft Endpoint Manager.*
+
+</div>
+
+
+
+
+Download latest version from Releases  
+  https://github.com/win64app/IntuneWinAppUtil/releases/
+
+
+<div align="center">
+
+# ❖ IntuneWinAppUtil — Microsoft Win32 Content Prep Tool ❖
 
 
 
